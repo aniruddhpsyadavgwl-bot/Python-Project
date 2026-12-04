@@ -1,0 +1,3 @@
+Total Sales: 305.74
+Highest Sales Label: B
+Highest Sales: 125.50
